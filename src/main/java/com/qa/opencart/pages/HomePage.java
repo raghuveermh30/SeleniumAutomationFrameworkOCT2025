@@ -28,12 +28,12 @@ public class HomePage {
     private final By searchBtn = By.cssSelector("div#search button");
 
     //2. Page Actions
-    @Step("getHomePageTitle")
+    @Step("get Home Page Title")
     public String getHomePageTitle() {
         return elementUtil.waitForTitleIs(AppConstants.HOME_PAGE_TITLE, AppConstants.DEFAULT_TIME_OUT);
     }
 
-    @Step("getHomePageUrl")
+    @Step("get Home Page Url")
     public String getHomePageUrl() {
         String url = elementUtil.waitForUrlContains(AppConstants.HOME_PAGE_URL_FRACTION_VALUE, AppConstants.DEFAULT_TIME_OUT);
         System.out.println("Home Page Title --> " + url);
@@ -66,7 +66,7 @@ public class HomePage {
         return new SearchResultsPage(driver);
     }
 
-    @Step("clickLogout")
+    @Step("click Logout")
     public void clickLogout() {
         if (isLogoutLinkExist()) {
             elementUtil.doClick(logoutLink);

@@ -26,21 +26,21 @@ public class LoginPage {
     private final By registerLink = By.linkText("Register");
 
     //2. Public Page actions -- Methods (features)
-    @Step("getLoginTitle")
+    @Step("get Login Title")
     public String getLoginTitle() {
         String title = elementUtil.waitForTitleIs(AppConstants.LOGIN_PAGE_TITLE, AppConstants.DEFAULT_TIME_OUT);
         System.out.println("Title of Login Page : " + title);
         return title;
     }
 
-    @Step("getLoginPageUrl")
+    @Step("get Login Page Url")
     public String getLoginPageUrl() {
         String url = elementUtil.waitForUrlContains(AppConstants.LOGIN_PAGE_URL_FRACTION_VALUE, AppConstants.DEFAULT_TIME_OUT);
         System.out.println("Current of Login Page : " + url);
         return url;
     }
 
-    @Step("isForgotPwdLinkExist")
+    @Step("is Forgot Pwd Link Exist")
     public boolean isForgotPwdLinkExist() {
         return elementUtil.doElementIsDisplayed(forgotPwd);
     }
